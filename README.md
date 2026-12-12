@@ -1,8 +1,8 @@
 # Lantern Deep
 
-![make.fun competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badge/best-maze-game-20261212-1200/hassh353/makefun-best-maze-game/rank.svg)
-![reward](https://make.fun/badge/best-maze-game-20261212-1200/hassh353/makefun-best-maze-game/reward.svg)
+[![make.fun competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/hassh353/makefun-best-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/hassh353/makefun-best-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A fog-bound cavern maze game for the desktop browser. You are an explorer
 with a lantern, descending through five caverns. Your light charts the map
